@@ -44,6 +44,10 @@ RAG-Customer-Support/
 │
 ├── Data/
 │   └── support_manual.pdf
+├── Docs/
+│   └── High Level Design.pdf
+│   └── Low Level Design.pdf
+│   └── Technical Document.pdf
 │
 ├── chroma_db/
 │
